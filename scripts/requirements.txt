@@ -1,0 +1,8 @@
+fonttools[woff]>=4.50
+skia-pathops>=0.8
+ufoLib2>=0.16
+numpy>=1.24
+pillow>=10.0
+opentype-sanitizer>=9.1
+scipy>=1.10
+scikit-image>=0.21

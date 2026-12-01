@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Try Confu in your browser
+    url: https://irgenslj.github.io/Confufont/
+    about: The Confu Playground. Type, style, download.
+  - name: CONFUstudio
+    url: https://github.com/IrgenSlj/Confustudio
+    about: The open-source browser music studio from the same designer. Groovebox, sequencing, sampling.

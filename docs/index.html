@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confu Playground</title>
+<meta name="description" content="Make posts, thumbnails and wallpapers in Confu, a free open-source display typeface. Type, pick a style and colour, download a PNG.">
+<meta property="og:title" content="Confu Playground">
+<meta property="og:description" content="Type it, style it, post it. A free open-source typeface by Le Confusier.">
+<meta property="og:image" content="https://irgenslj.github.io/Confufont/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="fonts/confu.css">
+<style>
+  :root { --paper:#F5F4EF; --ink:#141416; --soft:#5E5E63; --line:#D8D5CC; --red:#B3412E; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.45 "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  a { color:var(--red); }
+  header { padding:28px clamp(16px,4vw,48px) 8px; display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:12px; }
+  .brand { font-family:"Confu", Arial, sans-serif; font-weight:700; font-size:clamp(44px,8vw,88px); line-height:1; margin:0; }
+  .tag { margin:0; color:var(--soft); font-size:18px; }
+  main { display:flex; flex-wrap:wrap; gap:28px; padding:16px clamp(16px,4vw,48px) 40px; }
+  .panel { flex:1 1 320px; max-width:420px; display:flex; flex-direction:column; gap:22px; }
+  .stage { flex:999 1 520px; min-width:0; display:flex; flex-direction:column; gap:14px; }
+  fieldset { border:0; margin:0; padding:0; display:flex; flex-direction:column; gap:10px; }
+  legend, .lab { font-weight:700; font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--red); padding:0; margin-bottom:8px; }
+  textarea { width:100%; min-height:110px; resize:vertical; padding:12px 14px; border:2px solid var(--line); border-radius:6px; background:#fff; color:var(--ink); font:700 28px/1.15 "Confu", Arial, sans-serif; }
+  textarea:focus, button:focus-visible, input:focus-visible + span, select:focus-visible { outline:3px solid #2D4A9A; outline-offset:2px; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .chips label { position:relative; }
+  .chips input { position:absolute; opacity:0; inset:0; margin:0; cursor:pointer; }
+  .chips span { display:inline-flex; align-items:center; min-height:44px; padding:0 14px; border:2px solid var(--line); border-radius:999px; background:#fff; font-size:15px; }
+  .chips input:checked + span { border-color:var(--ink); background:var(--ink); color:var(--paper); }
+  .sw span { width:44px; padding:0; justify-content:center; border-radius:50%; }
+  .sw input:checked + span { outline:3px solid var(--ink); outline-offset:2px; border-color:transparent; }
+  .row { display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+  input[type=range] { flex:1; min-width:160px; accent-color:var(--ink); }
+  .check { display:flex; gap:10px; align-items:center; min-height:44px; }
+  .check input { width:22px; height:22px; accent-color:var(--ink); }
+  .actions { display:flex; gap:12px; flex-wrap:wrap; }
+  .btn { min-height:48px; padding:0 22px; border:0; border-radius:999px; background:var(--ink); color:var(--paper); font:700 16px "Helvetica Neue", Helvetica, Arial, sans-serif; cursor:pointer; }
+  .btn.alt { background:#fff; color:var(--ink); border:2px solid var(--ink); }
+  .frame { background:#E4E1D8; border-radius:10px; padding:clamp(10px,2vw,24px); display:flex; justify-content:center; align-items:center; min-height:300px; }
+  canvas { max-width:100%; max-height:72vh; height:auto; box-shadow:0 8px 30px rgba(20,20,22,.18); background:#fff; }
+  .hint { margin:0; color:var(--soft); font-size:15px; }
+  section.more { padding:8px clamp(16px,4vw,48px) 56px; display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
+  .card { background:#fff; border:2px solid var(--line); border-radius:10px; padding:22px; display:flex; flex-direction:column; gap:10px; }
+  .card h2 { font-family:"Confu", Arial, sans-serif; font-weight:700; font-size:34px; line-height:1.05; margin:0; }
+  .card p { margin:0; color:#4A4A4F; }
+  .card .go { margin-top:auto; font-weight:700; }
+  .studio { background:var(--ink); border-color:var(--ink); color:var(--paper); }
+  .studio p { color:#C9C7BF; }
+  .studio a { color:#E58A72; }
+  footer { padding:24px clamp(16px,4vw,48px) 40px; color:var(--soft); font-size:14px; border-top:2px solid var(--line); }
+</style>
+</head>
+<body>
+<header>
+  <h1 class="brand">Confu Playground</h1>
+  <p class="tag">Type it, style it, post it. Free and open source.</p>
+</header>
+
+<main>
+  <div class="panel">
+    <div>
+      <label class="lab" for="txt">Your words</label>
+      <textarea id="txt" spellcheck="false">Make it
+Confu</textarea>
+      <p class="hint">Lowercase gives small caps. A black block means that letter isn’t drawn yet. <a href="https://github.com/IrgenSlj/Confufont/blob/main/GLYPHS.md">Draw it?</a></p>
+    </div>
+
+    <fieldset>
+      <legend>Style</legend>
+      <div class="chips" id="styles">
+        <label><input type="radio" name="style" value="400 normal"><span>Regular</span></label>
+        <label><input type="radio" name="style" value="400 italic"><span>Italic</span></label>
+        <label><input type="radio" name="style" value="700 normal" checked><span>Bold</span></label>
+        <label><input type="radio" name="style" value="700 italic"><span>Bold Italic</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Colour</legend>
+      <div class="chips sw" id="colours">
+        <label><input type="radio" name="col" value="#F5F4EF|#141416" checked aria-label="Ink on paper"><span style="background:#F5F4EF;color:#141416">A</span></label>
+        <label><input type="radio" name="col" value="#141416|#F5F4EF" aria-label="Paper on night"><span style="background:#141416;color:#F5F4EF">A</span></label>
+        <label><input type="radio" name="col" value="#B3412E|#F5F4EF" aria-label="Paper on oxide red"><span style="background:#B3412E;color:#F5F4EF">A</span></label>
+        <label><input type="radio" name="col" value="#D8A23E|#141416" aria-label="Ink on ochre"><span style="background:#D8A23E;color:#141416">A</span></label>
+        <label><input type="radio" name="col" value="#2D4A9A|#F5F4EF" aria-label="Paper on ultramarine"><span style="background:#2D4A9A;color:#F5F4EF">A</span></label>
+        <label><input type="radio" name="col" value="#93AB8E|#141416" aria-label="Ink on sage"><span style="background:#93AB8E;color:#141416">A</span></label>
+        <label><input type="radio" name="col" value="#A9C5D8|#141416" aria-label="Ink on pale blue"><span style="background:#A9C5D8;color:#141416">A</span></label>
+        <label><input type="radio" name="col" value="#4B3325|#F5F4EF" aria-label="Paper on umber"><span style="background:#4B3325;color:#F5F4EF">A</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Format</legend>
+      <div class="chips" id="formats">
+        <label><input type="radio" name="fmt" value="1080x1080" checked><span>Post 1:1</span></label>
+        <label><input type="radio" name="fmt" value="1080x1350"><span>Post 4:5</span></label>
+        <label><input type="radio" name="fmt" value="1080x1920"><span>Story / Reel</span></label>
+        <label><input type="radio" name="fmt" value="1280x720"><span>Thumbnail</span></label>
+        <label><input type="radio" name="fmt" value="1500x500"><span>Banner</span></label>
+        <label><input type="radio" name="fmt" value="2560x1440"><span>Wallpaper</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Layout</legend>
+      <div class="row"><label for="size">Size</label><input id="size" type="range" min="35" max="100" value="100"></div>
+      <div class="chips" id="aligns">
+        <label><input type="radio" name="align" value="left" checked><span>Left</span></label>
+        <label><input type="radio" name="align" value="center"><span>Centre</span></label>
+      </div>
+      <label class="check"><input id="caps" type="checkbox"> All capitals (no small caps)</label>
+      <label class="check"><input id="mark" type="checkbox" checked> Add a small #MadeWithConfu tag</label>
+    </fieldset>
+
+    <div class="actions">
+      <button class="btn" id="dl" type="button">Download PNG</button>
+      <button class="btn alt" id="share" type="button" hidden>Share</button>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="frame"><canvas id="cv" width="1080" height="1080" role="img" aria-label="Preview of your Confu image"></canvas></div>
+    <p class="hint">Free to use anywhere: videos, posts, merch, logos. Share what you make with <b>#MadeWithConfu</b>.</p>
+  </div>
+</main>
+
+<section class="more">
+  <div class="card">
+    <h2>Get the fonts</h2>
+    <p>Four styles for Mac, Windows, Linux and the web. Free under the SIL Open Font License.</p>
+    <a class="go" href="https://github.com/IrgenSlj/Confufont/releases/latest">Download Confu</a>
+  </div>
+  <div class="card">
+    <h2>Draw a letter</h2>
+    <p>Missing characters, real small caps, your own alphabet: Chinese, Korean, Cyrillic, Greek, Japanese and more. No coding needed to start.</p>
+    <a class="go" href="https://github.com/IrgenSlj/Confufont/blob/main/CONTRIBUTING.md">Join in</a>
+  </div>
+  <div class="card studio">
+    <h2>CONFUstudio</h2>
+    <p>From the same studio: an open-source music studio in your browser. Program beats on the GB-1 groovebox, chain patterns, sample and play live.</p>
+    <a class="go" href="https://github.com/IrgenSlj/Confustudio">Try CONFUstudio</a>
+  </div>
+  <div class="card">
+    <h2>Custom work</h2>
+    <p>Wordmarks, posters, creator packs and custom cuts of Confu, made by Le Confusier.</p>
+    <a class="go" href="https://github.com/IrgenSlj/Confufont/blob/main/CUSTOM.md">See what’s possible</a>
+  </div>
+</section>
+
+<footer>Confu by Le Confusier · <a href="https://github.com/IrgenSlj/Confufont">Confufont on GitHub</a> · SIL Open Font License 1.1 · Everything here runs in your browser; nothing you type is uploaded.</footer>
+
+<script>
+(() => {
+  const cv = document.getElementById('cv');
+  const ctx = cv.getContext('2d');
+  const txt = document.getElementById('txt');
+  const size = document.getElementById('size');
+  const caps = document.getElementById('caps');
+  const mark = document.getElementById('mark');
+  const val = (name) => document.querySelector(`input[name="${name}"]:checked`).value;
+  const CAP = 0.72, LH = 0.96;
+
+  function fontSpec(px, styleVal) {
+    const [w, st] = (styleVal || val('style')).split(' ');
+    return `${st} ${w} ${px}px Confu`;
+  }
+
+  function render() {
+    const [W, H] = val('fmt').split('x').map(Number);
+    const [bg, fg] = val('col').split('|');
+    cv.width = W; cv.height = H;
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    let text = txt.value.replace(/\s+$/g, '') || ' ';
+    if (caps.checked) text = text.toUpperCase();
+    const lines = text.split('\n');
+    const pad = Math.round(Math.min(W, H) * 0.09);
+    ctx.font = fontSpec(100);
+    const widest = Math.max(1, ...lines.map((l) => ctx.measureText(l).width));
+    const byW = (W - 2 * pad) / widest * 100;
+    const byH = (H - 2 * pad) / ((lines.length - 1) * LH + CAP);
+    const px = Math.max(8, Math.min(byW, byH) * (Number(size.value) / 100));
+    ctx.font = fontSpec(px);
+    ctx.fillStyle = fg;
+    ctx.textBaseline = 'alphabetic';
+    const align = val('align');
+    ctx.textAlign = align === 'center' ? 'center' : 'left';
+    const x = align === 'center' ? W / 2 : pad;
+    const block = (lines.length - 1) * LH * px + CAP * px;
+    let y = (H - block) / 2 + CAP * px;
+    for (const l of lines) { ctx.fillText(l, x, y); y += LH * px; }
+    if (mark.checked) {
+      const m = Math.max(14, Math.round(Math.min(W, H) * 0.024));
+      ctx.font = fontSpec(m, '700 normal');
+      ctx.globalAlpha = 0.55;
+      ctx.textAlign = 'right';
+      ctx.fillText('#MadeWithConfu', W - Math.round(pad * 0.5), H - Math.round(pad * 0.45));
+      ctx.globalAlpha = 1;
+    }
+  }
+
+  function blob() { return new Promise((res) => cv.toBlob(res, 'image/png')); }
+  function fileName() { return `confu-${val('fmt')}.png`; }
+
+  document.getElementById('dl').addEventListener('click', async () => {
+    const b = await blob();
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(b);
+    a.download = fileName();
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  });
+
+  const shareBtn = document.getElementById('share');
+  if (navigator.canShare) {
+    const probe = new File([new Blob()], 'x.png', { type: 'image/png' });
+    if (navigator.canShare({ files: [probe] })) shareBtn.hidden = false;
+  }
+  shareBtn.addEventListener('click', async () => {
+    const b = await blob();
+    const f = new File([b], fileName(), { type: 'image/png' });
+    try { await navigator.share({ files: [f], text: '#MadeWithConfu' }); } catch (e) { /* cancelled */ }
+  });
+
+  document.querySelectorAll('input, textarea').forEach((el) => el.addEventListener('input', render));
+  const loads = ['400 normal', '400 italic', '700 normal', '700 italic'].map((s) => document.fonts.load(fontSpec(100, s)));
+  Promise.all(loads).then(render, render);
+  render();
+})();
+</script>
+</body>
+</html>

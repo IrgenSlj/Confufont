@@ -1,0 +1,5 @@
+/* Confu 1.000 | SIL Open Font License 1.1 | one family, four styles */
+@font-face { font-family: "Confu"; src: url("Confu-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Confu"; src: url("Confu-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Confu"; src: url("Confu-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Confu"; src: url("Confu-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }

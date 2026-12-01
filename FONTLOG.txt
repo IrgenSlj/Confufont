@@ -1,0 +1,57 @@
+FONTLOG for the Confu fonts
+===========================
+
+This file provides detailed information on the Confu font software, as
+recommended for fonts released under the SIL Open Font License.
+
+
+Basic Font Information
+----------------------
+
+Confu is a geometric display typeface by Le Confusier, inspired by the
+curves and masses of modernist architecture and by Le Corbusier. Every
+capital is built from a square cell, stems one third of the cap height,
+half-circle bowls and quarter-radius lobes, and has no closed counters.
+
+The family has four styles. Bold is the upright drawing, solid; Bold Italic
+is the soft cut, the same skeleton with rounded corners. Regular and Italic
+are generated from them as constant-width outlines drawn inside the edge, so
+all four styles share the same widths and spacing.
+
+Confu is a work in progress and a community project: anyone can contribute
+missing characters, real small caps, or a whole new script such as Chinese,
+Korean, Cyrillic or Greek. The progress board is in GLYPHS.md.
+
+Source files are UFO masters in sources/. The fonts are built with the
+scripts in scripts/ (fontTools, skia-pathops, ufoLib2).
+
+Project home: https://github.com/IrgenSlj/Confufont
+Playground:   https://irgenslj.github.io/Confufont/
+
+"Confu" is a Reserved Font Name. Modified versions published outside the
+Confufont project must use a different name.
+
+
+ChangeLog
+---------
+
+30 November 2026 (Le Confusier) Confu Version 1.000
+- First public release: four styles, 26 capitals, small caps, figures,
+  22 signs, kerning and c2sc. See CHANGELOG.md for details.
+
+2026 (Le Confusier)
+- Complete redraw of the alphabet, figures and signs in two cuts.
+
+2023 (Le Confusier)
+- First sheet of letters.
+
+
+Acknowledgements
+----------------
+
+If you make modifications, be sure to add your name (N), email or link (E),
+web address (W) and description (D). This list is in alphabetical order.
+
+N: Le Confusier
+W: https://github.com/IrgenSlj
+D: Original designer

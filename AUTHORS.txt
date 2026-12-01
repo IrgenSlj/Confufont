@@ -1,0 +1,4 @@
+# Authors of Confu, for copyright purposes.
+# People who contribute are listed in CONTRIBUTORS.txt.
+
+Le Confusier

@@ -1,0 +1,48 @@
+name: Build fonts
+
+# Every push and pull request rebuilds the four styles from sources/ and validates them.
+# Pushing a tag like v1.000 also publishes a GitHub Release with the download zip.
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install build tools
+        run: pip install -r scripts/requirements.txt
+
+      - name: Build fonts and release zip
+        run: python scripts/build.py --zip
+
+      - name: Validate (OpenType Sanitizer, naming, style linking)
+        run: python scripts/check.py
+
+      - name: Upload build
+        uses: actions/upload-artifact@v4
+        with:
+          name: confu-fonts
+          path: |
+            fonts/
+            dist/*.zip
+
+      - name: Publish release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.zip
+          generate_release_notes: true

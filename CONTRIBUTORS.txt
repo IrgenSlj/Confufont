@@ -1,0 +1,4 @@
+# People who have contributed to Confu.
+# Add yourself in your first pull request: Name <link or email, optional>
+
+Le Confusier (design)

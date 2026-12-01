@@ -231,3 +231,23 @@ Text, images and videos you make with Confu are yours. The license doesn't cover
 Designed by **Le Confusier**, with everyone in [CONTRIBUTORS.txt](CONTRIBUTORS.txt). Version history is in [FONTLOG.txt](FONTLOG.txt) and the [CHANGELOG](CHANGELOG.md).
 
 Be kind: Confu is made by people of every age and every alphabet. Read the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+---
+
+<p align="center">
+  <a href="https://github.com/IrgenSlj/Confustudio">
+    <img src="documentation/images/confustudio-gb1.png" alt="CONFUstudio GB-1 groovebox: step sequencer, knobs, faders and pads" width="100%">
+  </a>
+</p>
+
+<h2 align="center">🎛 CONFUstudio: make the music too</h2>
+
+<p align="center">
+  <b>A free, open-source digital music production studio.</b><br>
+  Program beats on the GB-1 groovebox, sequence drums, bass and lead, tweak the sound with real-feeling knobs and faders, and play it live, right in your browser.
+</p>
+
+<p align="center">
+  <a href="https://github.com/IrgenSlj/Confustudio"><b>→ Get CONFUstudio on GitHub</b></a><br>
+  <sub>Free · Open source · Same designer as Confu</sub>
+</p>

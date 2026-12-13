@@ -4,6 +4,11 @@
 
 Nothing yet. Your glyph could be the first line here.
 
+## 1.001 (2026-12-13)
+
+- Font names: the designer, manufacturer and copyright holder are now **Irgen Salianji**. The letters, spacing and kerning are unchanged.
+- README: new CONFUstudio screenshot and a tidier page.
+
 ## 1.000 (2026-11-30)
 
 First public release, published as **Confufont** on GitHub.

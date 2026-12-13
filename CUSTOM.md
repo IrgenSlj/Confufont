@@ -1,6 +1,6 @@
-# Custom work by Le Confusier
+# Custom work by Irgen Salianji
 
-Confu is free and always will be. If you'd like something made especially for you, Le Confusier, the designer of Confu and [CONFUstudio](https://github.com/IrgenSlj/Confustudio), takes commissions.
+Confu is free and always will be. If you'd like something made especially for you, Irgen Salianji, the designer of Confu and [CONFUstudio](https://github.com/IrgenSlj/Confustudio), takes commissions.
 
 ## What you can commission
 
@@ -16,11 +16,11 @@ Confu is free and always will be. If you'd like something made especially for yo
 
 - **The artwork you commission is yours.** Logos, posters and images made with Confu aren't covered by the font's licence.
 - **Fonts based on Confu stay open.** Under the SIL Open Font License, a custom version of the font is shared under the same licence, and because "Confu" is a Reserved Font Name, it gets its own name. You're paying for the design work, not for the right to use Confu, which everyone already has.
-- **Need something exclusive?** Le Confusier can draw an original typeface for you from scratch in the Confu spirit, licensed on your terms.
+- **Need something exclusive?** Irgen Salianji can draw an original typeface for you from scratch in the Confu spirit, licensed on your terms.
 
 ## Get in touch
 
-Open a [Custom work](../../issues/new?template=custom-work.md) request, or contact Le Confusier privately through the [GitHub profile](https://github.com/IrgenSlj). Say what you'd like, where it will be used, and when you need it.
+Open a [Custom work](../../issues/new?template=custom-work.md) request, or contact Irgen Salianji privately through the [GitHub profile](https://github.com/IrgenSlj). Say what you'd like, where it will be used, and when you need it.
 
 ## Support Confu
 

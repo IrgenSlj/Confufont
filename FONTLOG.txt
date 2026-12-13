@@ -8,7 +8,7 @@ recommended for fonts released under the SIL Open Font License.
 Basic Font Information
 ----------------------
 
-Confu is a geometric display typeface by Le Confusier, inspired by the
+Confu is a geometric display typeface by Irgen Salianji, inspired by the
 curves and masses of modernist architecture and by Le Corbusier. Every
 capital is built from a square cell, stems one third of the cap height,
 half-circle bowls and quarter-radius lobes, and has no closed counters.
@@ -35,14 +35,18 @@ Confufont project must use a different name.
 ChangeLog
 ---------
 
-30 November 2026 (Le Confusier) Confu Version 1.000
+13 December 2026 (Irgen Salianji) Confu Version 1.001
+- Font names: designer, manufacturer and copyright are now Irgen Salianji.
+  The letters are unchanged.
+
+30 November 2026 (Irgen Salianji) Confu Version 1.000
 - First public release: four styles, 26 capitals, small caps, figures,
   22 signs, kerning and c2sc. See CHANGELOG.md for details.
 
-2026 (Le Confusier)
+2026 (Irgen Salianji)
 - Complete redraw of the alphabet, figures and signs in two cuts.
 
-2023 (Le Confusier)
+2023 (Irgen Salianji)
 - First sheet of letters.
 
 
@@ -52,6 +56,6 @@ Acknowledgements
 If you make modifications, be sure to add your name (N), email or link (E),
 web address (W) and description (D). This list is in alphabetical order.
 
-N: Le Confusier
+N: Irgen Salianji
 W: https://github.com/IrgenSlj
 D: Original designer

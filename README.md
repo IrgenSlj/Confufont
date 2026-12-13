@@ -134,14 +134,14 @@ Every contributor is credited in [CONTRIBUTORS.txt](CONTRIBUTORS.txt) and in the
 - **Use it anywhere, free:** YouTube, TikTok, Instagram, Twitch overlays, podcasts, thumbnails, posters, merch you sell, client work.
 - **Install it on your computer** and it shows up in CapCut, Premiere, Final Cut, DaVinci Resolve, OBS, Canva (upload it), Figma, Affinity and Photoshop.
 - **On your phone?** Make your images in the [Playground](https://irgenslj.github.io/Confufont/) and share them straight to your apps.
-- **Credit is optional**, but it always helps: *Font: Confu by Le Confusier*.
+- **Credit is optional**, but it always helps: *Font: Confu by Irgen Salianji*.
 - **The one thing you can't do** is sell the font files on their own. Everything you *make* with them is yours.
 
 <img src="documentation/images/waterfall.png" alt="Confu Bold from 32 to 216 pixels" width="100%">
 
 ## Install
 
-Download **Confu-1.000.zip** from the [latest release](https://github.com/IrgenSlj/Confufont/releases/latest), or grab the files from [`fonts/`](fonts).
+Download **Confu-1.001.zip** from the [latest release](https://github.com/IrgenSlj/Confufont/releases/latest), or grab the files from [`fonts/`](fonts).
 
 | | |
 | --- | --- |
@@ -168,24 +168,10 @@ Copy `webfonts/` to your site and link the stylesheet. It declares all four styl
 
 ---
 
-## 🎛 From the same studio: CONFUstudio
-
-<table><tr><td>
-
-**[CONFUstudio](https://github.com/IrgenSlj/Confustudio)** is Le Confusier's open-source music studio that runs **in your browser**. Its first instrument is **GB-1**, a groovebox: program beats, lock parameters per step, chain patterns into songs, and play live with performance controls.
-
-Under the hood is a realtime audio engine written in Rust and compiled to WebAssembly, so it runs the same in the browser and on the desktop. It's built for people who like to tweak, sample and perform, and it's open for contributors too (Apache-2.0).
-
-Confu gives you the letters; CONFUstudio gives you the sound. Use them together for your cover art, visualisers and title cards.
-
-**[→ Check out CONFUstudio](https://github.com/IrgenSlj/Confustudio)** and give it a ⭐ if you like it.
-
-</td></tr></table>
-
 ## 💛 Support Confu
 
 - ⭐ **Star this repo.** It helps more people find Confu.
-- 💖 **[Sponsor Le Confusier](https://github.com/sponsors/IrgenSlj)** to keep new letters and new alphabets coming.
+- 💖 **[Sponsor Irgen Salianji](https://github.com/sponsors/IrgenSlj)** to keep new letters and new alphabets coming.
 - ✦ **Commission something.** Custom wordmarks, posters, creator packs and custom cuts of Confu. See **[CUSTOM.md](CUSTOM.md)**.
 - 📣 **Post with #MadeWithConfu** and tell a friend who draws.
 
@@ -194,14 +180,15 @@ Confu gives you the letters; CONFUstudio gives you the sound. Use them together 
 ## Build from source
 
 ```sh
-python3 -m pip install -r scripts/requirements.txt
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r scripts/requirements.txt
 make              # build fonts/ from sources/ and validate them
 make board        # update the progress board (GLYPHS.md)
 make specimens    # regenerate the images on this page
 make release      # write dist/Confu-<version>.zip
 ```
 
-Every pull request is built and checked on GitHub. Pushing a tag such as `v1.001` builds the fonts and publishes the release zip automatically.
+Every pull request is built and checked on GitHub. Pushing a tag such as `v1.002` builds the fonts and publishes the release zip automatically.
 
 ```
 sources/                  UFO masters: Confu-Bold.ufo (upright), Confu-BoldItalic.ufo (soft)
@@ -228,26 +215,31 @@ Text, images and videos you make with Confu are yours. The license doesn't cover
 
 ## Credits
 
-Designed by **Le Confusier**, with everyone in [CONTRIBUTORS.txt](CONTRIBUTORS.txt). Version history is in [FONTLOG.txt](FONTLOG.txt) and the [CHANGELOG](CHANGELOG.md).
+Designed by **Irgen Salianji**, with everyone in [CONTRIBUTORS.txt](CONTRIBUTORS.txt). Version history is in [FONTLOG.txt](FONTLOG.txt) and the [CHANGELOG](CHANGELOG.md).
 
 Be kind: Confu is made by people of every age and every alphabet. Read the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ---
 
-<p align="center">
-  <a href="https://github.com/IrgenSlj/Confustudio">
-    <img src="documentation/images/confustudio-gb1.png" alt="CONFUstudio GB-1 groovebox: step sequencer, knobs, faders and pads" width="100%">
-  </a>
-</p>
-
 <h2 align="center">🎛 CONFUstudio: make the music too</h2>
 
 <p align="center">
-  <b>A free, open-source digital music production studio.</b><br>
-  Program beats on the GB-1 groovebox, sequence drums, bass and lead, tweak the sound with real-feeling knobs and faders, and play it live, right in your browser.
+  <a href="https://github.com/IrgenSlj/Confustudio">
+    <img src="documentation/images/confustudio.png" alt="CONFUstudio GB-1: the sampler screen, performance knobs, a 16-pad step sequencer with chords, and the track strip" width="460">
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/IrgenSlj/Confustudio"><b>→ Get CONFUstudio on GitHub</b></a><br>
-  <sub>Free · Open source · Same designer as Confu</sub>
+  <b>GB-1, a free, open-source groovebox that runs in your browser.</b><br>
+  Write a whole track in one small instrument: drums, basses, leads, chords and samples, a pedalboard of effects, a mixer and a performance strip.
+</p>
+
+<p align="center">
+  Confu gives you the letters; CONFUstudio gives you the sound. Use them together for cover art, visualisers and title cards.
+</p>
+
+<p align="center">
+  <a href="https://irgenslj.github.io/Confustudio/"><b>▶ Play it in your browser</b></a> ·
+  <a href="https://github.com/IrgenSlj/Confustudio"><b>⭐ CONFUstudio on GitHub</b></a><br>
+  <sub>Free · Open source (MIT or Apache-2.0) · By the designer of Confu</sub>
 </p>

@@ -19,6 +19,6 @@ Confu is made by people of all ages, skill levels, backgrounds and alphabets. He
 
 ## If something goes wrong
 
-Use GitHub's **Report content** option on the comment or issue, or contact the maintainers privately through the [Le Confusier GitHub profile](https://github.com/IrgenSlj). Reports are handled confidentially. Maintainers may edit or remove content, and may block people who break these rules.
+Use GitHub's **Report content** option on the comment or issue, or contact the maintainers privately through [Irgen Salianji's GitHub profile](https://github.com/IrgenSlj). Reports are handled confidentially. Maintainers may edit or remove content, and may block people who break these rules.
 
 This applies everywhere the project lives: issues, pull requests, discussions and the showcase.

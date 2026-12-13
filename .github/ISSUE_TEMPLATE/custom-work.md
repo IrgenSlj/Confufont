@@ -1,6 +1,6 @@
 ---
 name: Custom work request
-about: Commission a wordmark, poster, creator pack or custom cut from Le Confusier
+about: Commission a wordmark, poster, creator pack or custom cut from Irgen Salianji
 title: "Custom work: "
 labels: custom work
 ---
@@ -13,4 +13,4 @@ labels: custom work
 **Timing**
 
 **How to reach you**
-<!-- Prefer to talk privately? Say so, and Le Confusier will get in touch. Don't post private contact details here. -->
+<!-- Prefer to talk privately? Say so, and Irgen Salianji will get in touch. Don't post private contact details here. -->

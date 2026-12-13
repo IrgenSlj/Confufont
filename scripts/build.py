@@ -291,7 +291,7 @@ CSS = """/* Confu {version} | SIL Open Font License 1.1 | one family, four style
 """
 
 INSTALL = """CONFU {version}
-A geometric display typeface by Le Confusier. SIL Open Font License 1.1 (see OFL.txt).
+A geometric display typeface by Irgen Salianji. SIL Open Font License 1.1 (see OFL.txt).
 
 INSTALL
   macOS    double-click each .otf in otf/ and press Install Font (or drag them into Font Book)

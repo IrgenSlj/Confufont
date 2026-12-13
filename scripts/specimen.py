@@ -75,7 +75,7 @@ def hero():
     f = confu("Bold", 560)
     t = "CONFU"
     text(d, ((W - width(t, f)) / 2, 760), t, f, INK)
-    text(d, (120, 980), "A geometric display typeface by Le Confusier", label(44), INK)
+    text(d, (120, 980), "A geometric display typeface by Irgen Salianji", label(44), INK)
     s = "SIL Open Font License 1.1"
     text(d, (W - 120 - width(s, label(32)), 980), s, label(32), SOFT)
     save(im, "hero.png")

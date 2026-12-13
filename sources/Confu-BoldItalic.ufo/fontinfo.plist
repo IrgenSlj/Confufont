@@ -7,7 +7,7 @@
 	<key>capHeight</key>
 	<integer>720</integer>
 	<key>copyright</key>
-	<string>Copyright 2026 The Confu Project Authors (https://github.com/IrgenSlj/Confufont), with Reserved Font Name "Confu".</string>
+	<string>Copyright 2026 Irgen Salianji (https://github.com/IrgenSlj/Confufont), with Reserved Font Name "Confu".</string>
 	<key>descender</key>
 	<integer>-260</integer>
 	<key>familyName</key>
@@ -19,7 +19,7 @@
 	<key>openTypeNameDescription</key>
 	<string>Confu: a geometric capital alphabet after the curves and masses of modernist architecture.</string>
 	<key>openTypeNameDesigner</key>
-	<string>Le Confusier</string>
+	<string>Irgen Salianji</string>
 	<key>openTypeNameDesignerURL</key>
 	<string>https://github.com/IrgenSlj</string>
 	<key>openTypeNameLicense</key>
@@ -27,7 +27,7 @@
 	<key>openTypeNameLicenseURL</key>
 	<string>https://openfontlicense.org</string>
 	<key>openTypeNameManufacturer</key>
-	<string>Le Confusier</string>
+	<string>Irgen Salianji</string>
 	<key>openTypeNameManufacturerURL</key>
 	<string>https://github.com/IrgenSlj/Confufont</string>
 	<key>openTypeOS2VendorID</key>
@@ -41,7 +41,7 @@
 	<key>versionMajor</key>
 	<integer>1</integer>
 	<key>versionMinor</key>
-	<integer>0</integer>
+	<integer>1</integer>
 	<key>xHeight</key>
 	<integer>576</integer>
 </dict>
